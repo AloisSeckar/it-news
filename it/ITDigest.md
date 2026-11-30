@@ -129,4 +129,4 @@ Check also my [Nuxt News](https://alois-seckar.cz/digest-nuxt), [Java News](http
 | **`2003-08-29`** | [Cannot Measure Productivity](https://martinfowler.com/bliki/CannotMeasureProductivity.html) - **Martin Fowler** about evaluating devs' productivity |
 
 ---
-_This list is being actively maintained since 04/2024_
+> _This list is being actively maintained since 04/2024_

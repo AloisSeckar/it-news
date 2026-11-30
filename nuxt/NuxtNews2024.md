@@ -217,5 +217,4 @@ Check also my [Java News](https://alois-seckar.cz/digest-java), [AI News](https:
 | **`2023-11-06`** | [Nuxt 3.8.1](https://github.com/nuxt/nuxt/releases/tag/v3.8.1) - **Nuxt** patch release |
 
 ---
-
-This news archive is being maintained since 11/2023
+> _This list is being actively maintained since 11/2023_

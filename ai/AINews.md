@@ -44,4 +44,4 @@ Stay up-to-date with the following even more dedicated websites:
 | **`2026-11-02`** | [Elon Musk throttles Grok Bot limits due to 'unsustainably high' costs](https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/) - **Grok Bot** users hit their weekly usage limits unexpectedly after Musk confirmed that serving costs were too high relative to revenue |
 
 ---
-_This list is being actively maintained since 11/2026_
+> _This list is being actively maintained since 11/2026_

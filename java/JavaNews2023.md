@@ -93,3 +93,6 @@ Various interesting articles I came across over the time:
 | **2023-08-22** | [Exploring the design of Java’s new virtual threads](https://blogs.oracle.com/javamagazine/post/java-virtual-threads) - gain deeper insight and better understanding of one of the most anticipated feature of Java 21 - Virtual threads |
 | **2023-07-11** | [Java 21 - Java 17 = 42 JEPs view](https://dev.to/pfilaretov42/java-21-java-17-42-jeps-view-ckk) - simple but useful list grouping the new features between Java 17 and Java 21 |
 | **2020-12-17** | [Troubleshooting Native Memory Leaks in Java Applications](https://poonamparhar.github.io/troubleshooting_native_memory_leaks/) - how to understand, diagnose and confirm leaks coming from native code interactions with memory |
+
+---
+> _This list is being actively maintained since 09/2023_
