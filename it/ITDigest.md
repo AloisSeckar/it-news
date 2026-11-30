@@ -12,6 +12,7 @@ Check also my [Nuxt News](https://alois-seckar.cz/digest-nuxt), [Java News](http
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-11-17`** | [Why I Switched to Vite+](https://www.bencodezen.io/blog/why-i-switched-to-vite-plus) - an insightful personal experience of adopting **Vite+** as a primary JavaScript development toolchain unified in a single CLI |
 | **`2026-11-09`** | [Maven Practices That Pay Off](https://foojay.io/today/beyond-mvn-install-maven-practices/) - practical tips for **Maven** build settings to make your apps better |
 | **`2026-09-17`** | [A Simple Guide to Calm UI](https://maxschmitt.me/posts/calm) - seven things (not) to do for better user experience in your apps |
 | **`2026-07-28`** | [To Cache or Not to Cache Virtual Threads](https://quarkus.io/blog/to-cache-or-not-to-cache-virtual-threads/) - what really happens with Java virtual threads execution in **Quarkus** and how it is releated to pooling |
@@ -64,7 +65,7 @@ Check also my [Nuxt News](https://alois-seckar.cz/digest-nuxt), [Java News](http
 | **`2025-02-04`** | [The End of Programming as We Know It](https://www.oreilly.com/radar/the-end-of-programming-as-we-know-it/) - why you shouldn't be afraid of "AI will take our jobs" doomsaying |
 | **`2025-01-30`** | [Assert but Verify](https://donraab.medium.com/assert-but-verify-b2727bd63f6c) - lessons learned about Java inheritance by the developer of **Eclipse Collections** |
 | **`2025-01-22`** | [C stdlib isn’t threadsafe and even safe Rust didn’t save us](https://www.edgedb.com/blog/c-stdlib-isn-t-threadsafe-and-even-safe-rust-didn-t-save-us) - an insightful deep dive into low-level Rust/C debugging |
-| **`2025-01-07`** | [Accessibility essentials every front-end developer should know](https://martijnhols.nl/blog/accessibility-essentials-every-front-end-developer-should-know) - simple but very useful "checklist" of unwritten _A11Y_ rules you should keep in mind  |
+| **`2025-01-07`** | [Accessibility essentials every front-end developer should know](https://martijnhols.nl/blog/accessibility-essentials-every-front-end-developer-should-know) - simple but very useful "checklist" of unwritten _A11Y_ rules you should keep in mind |
 | **`2025-01-05`** | [Balancing Text In CSS](https://ishadeed.com/article/balancing-text-css/) - see what can be done to improve your websites just by using simple **CSS** directives |
 
 ## 2024
