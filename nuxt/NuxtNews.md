@@ -26,6 +26,9 @@ Stay up-to-date with the following even more dedicated websites:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-11-30`** | [Nuxt 4.7.1](https://github.com/nuxt/nuxt/releases/tag/v4.7.1) - patch release of **Nuxt 4** with several performance improvements and fixes, including shared `useCookie` refs and speculation rules matching for trailing slashes |
+| **`2026-11-30`** | [v2.0.0](https://github.com/posva/pinia-colada/releases/tag/v2.0.0) - major release of **Pinia Colada** data fetching library for Vue with a breaking change to `invalidateQueries` error handling, new `streamedQuery()` and `streamedMutation()` helpers, and `signal` and `cancel()` support for mutations |
+| **`2026-11-30`** | [How to Add an AI Chatbot to Your Nuxt Website with Aiduko](https://mokkapps.de/blog/add-ai-chatbot-to-nuxt-with-aiduko) - practical guide to building a chat page with **Nuxt 4**, **Nuxt UI** and the **AI SDK** |
 | **`2026-11-23`** | [Nuxt 4.7](https://nuxt.com/blog/v4-7) - new minor release for **Nuxt 4** with experimental **WebMCP** support, a **Nitro v3** build option, validated `runtimeConfig`, server-side error boundaries and many performance improvements |
 | **`2026-11-18`** | [Nuxt UI 4.13](https://github.com/nuxt/ui/releases/tag/v4.13.0) - new minor release of **Nuxt UI** library module with new Toggle and ToggleGroup component, files in ChatPrompt, Toasts with promises, built-in ESLint config and various fixes and improvements |
 | **`2026-11-17`** | [v3.17.0](https://github.com/nuxt/content/releases/tag/v3.17.0) - new minor release of **Nuxt Content** module with support for **Nuxt 5**, faster client-side database and search index loading, and various fixes |
