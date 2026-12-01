@@ -20,6 +20,7 @@ Stay up-to-date with the following even more dedicated websites:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-11-30`** | [Anthropic is pausing the release of advanced AI models to improve safety](https://edition.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns) - **Anthropic** announced delays to the general availability of its advanced models while focusing on improving safety and security |
 | **`2026-11-28`** | [Google Enhances its Open-Source MaxText Training Framework for Long-Context Training](https://www.infoq.com/news/2026/11/google-long-context-training/) - Google adds four context parallelism strategies to its open-source **MaxText** JAX framework, enabling LLM training with context lengths up to 14 million tokens |
 | **`2026-11-25`** | [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust) - Anthropic describes migrating its **Messages API** from **Python** to **Rust**, using the production API as a verifier to test parity on live traffic and reducing CPU use per request |
 | **`2026-11-24`** | [MCP servers can now ship skills, run tasks, and more with Claude](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) - **Skills over MCP** enters public beta in **Claude**, letting MCP servers ship skills alongside their tools, while **Tasks** and **Elicitation** become generally available |
