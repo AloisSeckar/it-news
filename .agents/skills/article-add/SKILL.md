@@ -12,7 +12,7 @@ Each URL becomes one table row in the selected file.
 | First argument | Target file | Grouping |
 | --- | --- | --- |
 | `IT` | [it/ITDigest.md](../../../it/ITDigest.md) | Yearly (`## YYYY`) |
-| `AI` | [ai/AINews.md](../../../ai/AINews.md) | Yearly (`## YYYY`) |
+| `AI` | [ai/AINews.md](../../../ai/AINews.md) | Monthly (`## YYYY - Month`) |
 | `JAVA` | [java/JavaNews.md](../../../java/JavaNews.md) | Monthly (`## YYYY - Month`) |
 | `NUXT` | [nuxt/NuxtNews.md](../../../nuxt/NuxtNews.md) | Monthly (`## YYYY - Month`) |
 
@@ -38,7 +38,7 @@ Each URL becomes one table row in the selected file.
 
 1. Fetch all URLs in parallel. Ask for the title, publication date, author, and a content summary.
 2. Determine the date of each article (see below). Never guess it.
-3. Read the current sections of the selected file **after** fetching (current year sections for `it/ITDigest.md` and `ai/AINews.md`; current month sections at the top for `java/JavaNews.md` and `nuxt/NuxtNews.md`). The user edits these files by hand (shortening descriptions, fixing typos), so always work from the current content, not from memory.
+3. Read the current sections of the selected file **after** fetching (current year sections for `it/ITDigest.md`; current month sections at the top for `ai/AINews.md`, `java/JavaNews.md` and `nuxt/NuxtNews.md`). The user edits these files by hand (shortening descriptions, fixing typos), so always work from the current content, not from memory.
 4. Insert the rows (see Placement below) with a single edit per file where possible.
 5. Report briefly: one line per article with its date and the section it went to, plus any caveat.
 
@@ -71,17 +71,17 @@ Use the real publication date, in this order of preference:
 - Within a section, order rows by date, newest first. For equal dates, add the new row next to the existing rows of that date.
 - The file may already contain a few out-of-order rows. Do not reorder or reformat existing rows.
 
-### Yearly lists (`it/ITDigest.md`, `ai/AINews.md`)
+### Yearly lists (`it/ITDigest.md`)
 
 - Entries are grouped in `## YYYY` sections (e.g. `## 2026`). A late December article added in January goes to the previous year.
 - There are no yearly archive files (e.g. `ITDigest2025.md`) at this time.
-- **`it/ITDigest.md` only**: everything older than 2024 is collected in a single `## < 2024` section at the very bottom, above the closing `---` and the "this list is being actively maintained since" footer line. Do not create per-year sections below 2024.
-- **`ai/AINews.md` only**: the list is maintained since 11/2026, so there is no `## < 2024` section. Leave the `## Sources` section above the year sections untouched and keep year sections below it and above the closing `---` footer. If an article is older than the maintained-since date, still add it to its year section, but mention it in the report. A year section may exist with an empty table (header only); add rows directly below the header.
+- Everything older than 2024 is collected in a single `## < 2024` section at the very bottom, above the closing `---` and the "this list is being actively maintained since" footer line. Do not create per-year sections below 2024.
 
-### Monthly lists (`java/JavaNews.md`, `nuxt/NuxtNews.md`)
+### Monthly lists (`ai/AINews.md`, `java/JavaNews.md`, `nuxt/NuxtNews.md`)
 
-- Entries are grouped in `## YYYY - Month` sections (e.g. `## 2026 - October`). A late August article added in September goes to August.
+- Entries are grouped in `## YYYY - Month` sections (e.g. `## 2026 - October`). A late August article added in September goes to August. Newest month first.
 - Leave introductory sections above the month sections untouched (e.g. `## State of JDK`, `## Sources`, `## Events`, `## Upcoming events`).
+- **`ai/AINews.md` only**: the list is maintained since 11/2026. Leave `## Sources` untouched. There are no archive files at this time. If an article is older than the maintained-since date, still add it to its month section, but mention it in the report.
 - If the date belongs to a year other than the one in the file's sections, ask the user before touching archive files (`java/JavaNews2025.md`, `nuxt/NuxtNews2025.md`, etc.).
 
 ## Safe editing
