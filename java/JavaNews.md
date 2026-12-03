@@ -35,11 +35,18 @@ Check where can you meet fellow Java enthusiasts at:
 
 - <https://javaconferences.org/>
 
+## 2026 - December
+
+| Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
+| --- | :-- |
+| **`2026-12-01`** | [Spring Boot 4.2 Is Out. What Will Change If You Just Bump the Version?](https://foojay.io/today/spring-boot-4-2/) - migration checklist for **Spring Boot 4.2** covering the **AMQP 1.0** starter split, forwarded headers, Paketo buildpack images, **RestTemplate** deprecation and OTLP settings
+
 ## 2026 - November
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
 | **`2026-11-30`** | [JDK 28: jlink strip-debug Plugin Filters External Debug Symbols](https://inside.java/2026/11/30/quality-heads-up/) - **JDK 28** will make the `jlink` `--strip-debug` plugin also exclude external debug symbol files from the generated image |
+| **`2026-11-30`** | [From ChatMemory to the Session API in Spring AI 2.1](https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api) - migration from `ChatMemory` to the **Session API** in **Spring AI 2.1**, covering context compaction, conversation recall and behaviour changes
 | **`2026-11-26`** | [What Java4Shell Teaches About Patching Java at AI Speed](https://foojay.io/today/what-java4shell-teaches-about-patching-java-at-ai-speed/) - Azul's retrospective article on the recent Java security fixes and on making runtime patching a routine, automated path |
 | **`2026-11-26`** | [Decision Models in Spring AI 2.1: Yes, No, and How Sure](https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges) - introduces the **Spring AI 2.1** `DecisionModel` API, which returns typed answers with probabilities instead of text |
 | **`2026-11-25`** | [JDK 28: New jlink Security Properties Plugin](https://inside.java/2026/11/25/quality-heads-up/) - **JDK 28** will add the `jlink` `--security-properties` option that applies selected properties, such as `networkaddress.cache.ttl`, to the generated `java.security` file |
