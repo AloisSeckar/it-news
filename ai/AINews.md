@@ -20,9 +20,11 @@ Stay up-to-date with the following even more dedicated websites:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-03`** | [MiniMax M4: The Intelligence Frontier Under Compute Constraints](https://www.minimax.io/blog/m4) - meet a natively multimodal **mixture-of-experts** model with 2.74 trillion total parameters, 66 billion active per token and a 1-million-token context window, using the new **MSA2** sparse attention mechanism |
 | **`2026-12-02`** | [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) - new Google models offer lower time to first audio, optional high thinking, proactive video and more than 2,000 voices and faster live speech translation across more than 70 languages |
 | **`2026-12-02`** | [Content authenticity and detection tools for generative AI transparency](https://mistral.ai/news/content-authenticity/) - **Mistral** adds output marking with **C2PA** metadata and watermarking to its API, Studio and Vibe products, along with a detection tool |
 | **`2026-12-02`** | [Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents](https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/) - Cloudflare releases **Kitesurf**, a browser engine for AI agents that runs on **Cloudflare Workers** and exposes the Chrome DevTools Protocol, under the **Apache 2.0** license |
+| **`2026-12-01`** | [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026/) - OpenAI expands its work with **AWS** with **Cyber models** on **Amazon Bedrock**, **AWS Continuum** for code vulnerabilities in **Daybreak**, and a joint forward deployed engineering program |
 
 ## 2026 - November
 
