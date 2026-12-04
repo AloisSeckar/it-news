@@ -26,8 +26,11 @@ Each URL becomes one table row in the selected file.
 | **`YYYY-MM-DD`** | [Article Title](URL) - short description with **bold** key terms |
 ```
 
+- Every row starts with a pipe and ends with a pipe, including the last cell, with a space on each side of every pipe. Write the closing pipe as part of the
+  new row text, not as an afterthought. A row missing it is a broken table.
+
 - Title: the article's own title. Shorten only if it is very long or clickbaity.
-- Description: one sentence, after ` - `, in a neutral informative tone. No emojis, no marketing wording,
+- Description: one sentence, after a spaced hyphen, in a neutral informative tone. No emojis, no marketing wording,
   no opinions of your own. Say what the article announces or explains.
 - Bold (`**...**`) the key product, project, release, or version — e.g. `**Rust**`, `**React**`, `**Maven**` (IT/AI),
   `**JDK 28**`, `**Quarkus**`, `**WildFly 42**` (Java), `**Nuxt v4**`, `**Vue**`, `**Vite 8**` (Nuxt).
@@ -90,6 +93,8 @@ Use the real publication date, in this order of preference:
   After the edit, check that no existing row changed (for example, by grepping a neighbouring row). Past mistake:
   rewording `**Java 28**` to `**JDK 28**` in an unrelated row. Fix such slips immediately.
 - Do not add a row for a URL that is already in the selected file. Tell the user instead.
+- After every edit, check that each new row ends with a closing pipe. Run
+  `grep -n "^| \*\*" <file> | grep -v " |$"` and fix any line it prints before reporting.
 
 ## When a page cannot be read
 
