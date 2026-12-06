@@ -65,12 +65,14 @@ Check where can you meet fellow Java enthusiasts at:
 | **`2026-11-10`** | [Java 27's Post-Quantum TLS Handshake: How JEP 527 Brings Hybrid Key Exchange to JSSE](https://javapro.io/2026/11/10/java-27s-post-quantum-tls-handshake-how-jep-527-brings-hybrid-key-exchange-to-jsse/) - explains **JEP 527** adding the hybrid `X25519MLKEM768` group to **SunJSSE** in **JDK 27** |
 | **`2026-11-10`** | [Announcing a New Home for Spring for Apache Pulsar](https://spring.io/blog/2026/11/10/spring-pulsar-new-home-asf) - former _Spring for Apache Pulsar_ becomes **Apache Pulsar support for Spring** under the **Apache Pulsar** project |
 | **`2026-11-09`** | [A Valhalla Ticker in One int](https://inside.java/2026/11/09/inside-java-ticker-value-class/) - tutorial on building a stock ticker symbol as a single-`int` **JEP 401** `value` class in **JDK 28** |
+| **`2026-11-09`** | [Withdrawing the Primitive Patterns preview feature](https://mail.openjdk.org/archives/list/amber-spec-experts@openjdk.org/thread/UYEK3PGOHN6R56AHJTSLPGAY363K666S/) - **Primitive Types in Patterns, instanceof, and switch** development ceases and the feature is removed from **JDK 28**, while **Constant Patterns** is planned as a different feature |
 | **`2026-11-06`** | [JReleaser 2: The Road Ahead](https://andresalmiray.com/jreleaser-2-the-road-ahead/) - the **JReleaser** `development-2.x` branch starts rolling release requiring **Java 25** bytecode and **Gradle 9**, removes all deprecations, and drops OSX Intel artifacts |
 
 ## 2026 - October
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-10-29`** | [Harness Engineering for Java and Spring Boot Applications](https://www.sivalabs.in/blog/harness-engineering-for-java-and-spring-boot-applications/) - describes using **Agent Skills** and executable checks such as **Spotless**, **ArchUnit** and **Spring Modulith** in a `./mvnw verify` harness for **Spring Boot** projects |
 | **`2026-10-29`** | [Introducing the Quarkus Almanac](https://quarkus.io/blog/quarkus-almanac/) - new web tool for comparing any two **Quarkus** releases, covering config properties, managed dependencies, extensions, and class API changes |
 | **`2026-10-27`** | [TornadoVM v8.0.0: Meet TC, TornadoVM's Own Compiler](https://www.tornadovm.org/blogs/tornadovm-8-0-0-tc-tornadovm-compiler) - new major version of **TornadoVM** replaces the Graal compiler and JVMCI with its own pure-Java compiler **TC**, enabling Leyden AOT cache and Native Image support, readable generated kernels, and new tools like `tc emit` and `tornado-selftest` |
 | **`2026-10-27`** | [JDK 28: Value Classes](https://inside.java/2026/10/27/quality-heads-up/) - overview of upcoming **JEP 401** targetted into **JDK 28** and a call to action for testing |
