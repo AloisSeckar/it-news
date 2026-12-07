@@ -20,6 +20,7 @@ Stay up-to-date with the following even more dedicated websites:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-06`** | [Vibe-coding startup Anything shuts down its AI app builder](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) - **Anything** will disable its app editor on **December 11** and end hosting on **January 4, 2027**, and it recommends users migrate to **Replit** before data is deleted in March |
 | **`2026-12-05`** | [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/) - **OpenAI** and **Anthropic** report **weaknesses** in internet cryptography found while testing unreleased models, urging migration efforts to **post-quantum cryptography** |
 | **`2026-12-05`** | [Pebble's Index 01 ring puts AI agents at your fingertips](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/) - a **$75** voice-notes ring with a single record button that sends transcriptions to **reminders**, **notes** and optional **MCP** agents |
 | **`2026-12-04`** | [Gemini 4 Neon pushes usage to 'all time highs,' Sundar Pichai says](https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/) - Google CEO Sundar Pichai reports record **Gemini app** usage, with over 100 trillion cumulative tokens on **Gemini 4 Neon** |
