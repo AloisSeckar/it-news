@@ -22,6 +22,13 @@ Stay up-to-date with the following even more dedicated websites:
 
 - [Vue.js Amsterdam 2027](https://vuejs.amsterdam/) - **11-12 March 2027**, Amsterdam [NED]
 
+## 2026 - December
+
+| Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
+| --- | :-- |
+| **`2026-12-07`** | [Serve Different Homepages with Nuxt Named Views](https://mokkapps.de/blog/serve-different-homepages-with-nuxt-named-views) - guide to serving a public homepage and a logged-in dashboard at the same URL using **Nuxt 4.5** named views |
+| **`2026-12-01`** | [Authoring Nuxt Modules: Nuxt Kit and Publishing to NPM](https://certificates.dev/blog/authoring-nuxt-modules-nuxt-kit-and-publishing-to-npm) - guide to building, typing and publishing a **Nuxt** module with **Nuxt Kit** |
+
 ## 2026 - November
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
