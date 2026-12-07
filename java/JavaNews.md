@@ -39,6 +39,8 @@ Check where can you meet fellow Java enthusiasts at:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-07`** | [JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag](https://www.infoq.com/news/2026/12/jep-546-jdk-28/) - **JEP 546** adds adaptive heap sizing to **ZGC** in **JDK 28**, enabled with `-XX:+ZAdaptiveHeapSizing` and tuned with `-XX:ZGCIntensity`; it is off by default |
+| **`2026-12-03`** | [JDK 28 is now in Rampdown Phase One](https://mail.openjdk.org/archives/list/jdk-dev@openjdk.org/thread/4CIUD6KXFEH5E6OPCFXCML3JYDDLQAQ4/) - upcoming **JDK 28** enters Rampdown Phase One with its feature set frozen, and the `jdk28` stabilization branch is created |
 | **`2026-12-01`** | [Spring Boot 4.2 Is Out. What Will Change If You Just Bump the Version?](https://foojay.io/today/spring-boot-4-2/) - migration checklist for **Spring Boot 4.2** covering the **AMQP 1.0** starter split, forwarded headers, Paketo buildpack images, **RestTemplate** deprecation and OTLP settings |
 
 ## 2026 - November
