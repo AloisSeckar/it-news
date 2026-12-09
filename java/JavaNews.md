@@ -39,7 +39,10 @@ Check where can you meet fellow Java enthusiasts at:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-09`** | [Modernizing Java Background Jobs](https://javapro.io/2026/12/09/from-cron-to-carbon-cost-aware-modernizing-java-background-jobs/) - guide to **JobRunr** for scheduling **Java** background jobs with lambdas and annotations across SQL/NoSQL database using extended cron margins and energy forecasts |
+| **`2026-12-08`** | [JDK 28: Discontinued Primitive Pattern Preview](https://inside.java/2026/12/08/quality-heads-up/) - **JDK 28** will discontinue the primitive patterns preview (**JEP 455**) requiring source code using primitive patterns to be refactored |
 | **`2026-12-07`** | [JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag](https://www.infoq.com/news/2026/12/jep-546-jdk-28/) - **JEP 546** adds adaptive heap sizing to **ZGC** in **JDK 28**, enabled with `-XX:+ZAdaptiveHeapSizing` and tuned with `-XX:ZGCIntensity`; it is off by default |
+| **`2026-12-04`** | [Spring AI Recipe: Meet Spring AI Agent](https://www.linkedin.com/pulse/spring-ai-recipe-meet-agent-craig-walls-zlvfc/) - first introduction of the incubating **Spring AI Agent** project (planned for **Spring AI 3.0**), covering the `Agent` and `ChatClientAgent` abstractions, agent-level session memory with `SessionFeature`, and session compaction |
 | **`2026-12-03`** | [JDK 28 is now in Rampdown Phase One](https://mail.openjdk.org/archives/list/jdk-dev@openjdk.org/thread/4CIUD6KXFEH5E6OPCFXCML3JYDDLQAQ4/) - upcoming **JDK 28** enters Rampdown Phase One with its feature set frozen, and the `jdk28` stabilization branch is created |
 | **`2026-12-01`** | [Spring Boot 4.2 Is Out. What Will Change If You Just Bump the Version?](https://foojay.io/today/spring-boot-4-2/) - migration checklist for **Spring Boot 4.2** covering the **AMQP 1.0** starter split, forwarded headers, Paketo buildpack images, **RestTemplate** deprecation and OTLP settings |
 
