@@ -39,6 +39,7 @@ Check where can you meet fellow Java enthusiasts at:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-11`** | [TornadoVM v8.0.0 with Project Leyden and GraalVM Native Image](https://foojay.io/today/fast-start-up-for-gpu-java-tornadovm-leyden-graalvm-native-image/) - **TornadoVM v8.0.0** replaces its vendored **Graal** compiler with **TC**, so GPU Java applications can start from a **Project Leyden** AOT cache or as a **GraalVM Native Image** |
 | **`2026-12-09`** | [Modernizing Java Background Jobs](https://javapro.io/2026/12/09/from-cron-to-carbon-cost-aware-modernizing-java-background-jobs/) - guide to **JobRunr** for scheduling **Java** background jobs with lambdas and annotations across SQL/NoSQL database using extended cron margins and energy forecasts |
 | **`2026-12-08`** | [JDK 28: Discontinued Primitive Pattern Preview](https://inside.java/2026/12/08/quality-heads-up/) - **JDK 28** will discontinue the primitive patterns preview (**JEP 455**) requiring source code using primitive patterns to be refactored |
 | **`2026-12-07`** | [JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag](https://www.infoq.com/news/2026/12/jep-546-jdk-28/) - **JEP 546** adds adaptive heap sizing to **ZGC** in **JDK 28**, enabled with `-XX:+ZAdaptiveHeapSizing` and tuned with `-XX:ZGCIntensity`; it is off by default |
