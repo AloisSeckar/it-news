@@ -53,6 +53,7 @@ Stay up-to-date with the following even more dedicated websites:
 | **`2026-10-24`** | [Vue Fes Japan 2026](https://vuefes.jp/2026/en) - the Vue conference in Japan took place on **24 October 2026** in Tokyo, JPN |
 | **`2026-10-16`** | [Nuxt 4.6.2](https://github.com/nuxt/nuxt/releases/tag/v4.6.2) - another patch release of the new v4.6 branch with a new bunch of fixes including some security issues |
 | **`2026-10-15`** | [Nuxt UI 4.12](https://github.com/nuxt/ui/releases/tag/v4.12.0) - new minor release of **Nuxt UI** library module with new Chart component, better automatic integration with `@nuxtjs/i18n`, more optimized JS code and various fixes and improvements |
+| **`2026-10-11`** | [Nuxathon #2](https://github.com/nuxt/nuxt/issues/35561) - the second community hackathon for **Nuxt** developers took place between 18th and 19th July 2026 |
 | **`2026-10-11`** | [Nuxt Fonts v1.0.0](https://github.com/nuxt/fonts/releases/tag/v1.0.0) - Nuxt module for smooth inclusion of fonts into your projects reached stable v1 version |
 | **`2026-10-10`** | [Nuxt 4.6.1](https://github.com/nuxt/nuxt/releases/tag/v4.6.1) - first patch release of the new v4.6 branch with a load of fixes |
 | **`2026-10-06`** | [Nuxt 4.6](https://nuxt.com/blog/v4-6) - new minor release for **Nuxt 4** with new CLI v4, new `nuxt/server` import path, improved error messages, support for Vue Vapor Mode and many more features and improvements |
@@ -84,6 +85,7 @@ Stay up-to-date with the following even more dedicated websites:
 | **`2026-07-27`** | [Nuxt 4.5.1](https://nuxt.com/blog/v4-5-security) - new security patch release for **Nuxt 4** + couple of other buxfixes |
 | **`2026-07-27`** | [Nuxt 3.21.10](https://github.com/nuxt/nuxt/releases/tag/v3.21.10) - new patch release for **Nuxt 3** for backporting v4 security patches and fixes |
 | **`2026-07-22`** | [Nuxt Studio and What It Is](https://certificates.dev/blog/nuxt-studio-and-what-it-is) - an introduction to **Nuxt Studio**, an open-source visual CMS for **Nuxt Content** |
+| **`2026-07-19`** | [Nuxathon #1](https://github.com/nuxt/nuxt/issues/35561) - the first community hackathon for **Nuxt** developers too place between 18th and 19th July 2026 |
 | **`2026-07-18`** | [Nuxt 4.5](https://nuxt.com/blog/v4-5) - new release for **Nuxt 4** preparing to bridge to Nuxt v5 and bringing couple of new cool features |
 | **`2026-07-18`** | [Nuxt 3.21.9](https://github.com/nuxt/nuxt/releases/tag/v3.21.9) - new patch release for **Nuxt 3** for backporting v4 fixes |
 | **`2026-07-18`** | [Vue × Vite 2026 Developer Conference](https://vueconf.cn/) - Chinese Vue.js conference took place **18 July 2026** in Shanghai, CHN |
