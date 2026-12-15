@@ -12,6 +12,7 @@ Check also my [Nuxt News](https://alois-seckar.cz/digest-nuxt), [Java News](http
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-07`** | [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) - Anthropic's forward deployed engineers describe a five-phase, 13-step process of creating an enterprise **AI agent** |
 | **`2026-11-17`** | [Why I Switched to Vite+](https://www.bencodezen.io/blog/why-i-switched-to-vite-plus) - an insightful personal experience of adopting **Vite+** as a primary JavaScript development toolchain unified in a single CLI |
 | **`2026-11-09`** | [Maven Practices That Pay Off](https://foojay.io/today/beyond-mvn-install-maven-practices/) - practical tips for **Maven** build settings to make your apps better |
 | **`2026-09-25`** | [Improving site performance by shipping more CSS](https://github.blog/engineering/architecture-optimization/improving-site-performance-by-shipping-more-css/) - how GitHub systematically migrated from **CSS-in-JS** to **CSS Modules** over past months |
