@@ -26,6 +26,7 @@ Stay up-to-date with the following even more dedicated websites:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-15`** | [Nuxt v5 alpha](https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.0) - first alpha release of **Nuxt 5** unveiled for early testing, with **Nitro v3** as an optional install, one **Vite** build for client and server, `nuxt/server` utilities, **Standard Schema** for app config and deprecated APIs removal |
 | **`2026-12-14`** | [Make Your Nuxt App Agent-Ready with WebMCP](https://mokkapps.de/blog/make-your-nuxt-app-agent-ready-with-webmcp) - Michael Hoffmann explains **Nuxt 4.7** experimental **WebMCP** support, which turns template functions tagged with `@tool` into browser tools for AI agents |
 | **`2026-12-10`** | [Nuxt Test Utils 4.5.0](https://github.com/nuxt/test-utils/releases/tag/v4.5.0) - new minor release of **Nuxt Test Utils** with an `envName` option for **e2e** tests, generated types kept inside the test build directory, and fixes for **runtime-utils** and the vitest cache key |
 | **`2026-12-07`** | [Serve Different Homepages with Nuxt Named Views](https://mokkapps.de/blog/serve-different-homepages-with-nuxt-named-views) - guide to serving a public homepage and a logged-in dashboard at the same URL using **Nuxt 4.5** named views |
