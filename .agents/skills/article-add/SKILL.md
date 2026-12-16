@@ -56,7 +56,8 @@ Use the real publication date, in this order of preference:
 - Mailing-list announcements (mail-archive.com): use the date in the message header.
 - Anthropic launch pages (e.g. `anthropic.com/claude-...`): use the dated entry on <https://www.anthropic.com/news>. Research posts (`/research/...`) show `Published <date>` in the text.
 - OpenAI pages (`openai.com/index/...`) that show no date in the text: use the dated card on <https://openai.com/news/>.
-- If the date cannot be determined, ask the user. Do not invent one. If the user supplies it later, add the entry then.
+- Pages whose visible text has no date (e.g. blog.google): search the article source (raw HTML, `<script>` JSON, or `<meta>` tags) for `YYYY-` of the current year to find an embedded publish date. Use it only if it seemingly matches the article's publication, not a related-story or footer date.
+- If the date cannot be determined, ask the user. Do not invent one. If the user supplies it later, add the entry then. Do not invent one. If the user supplies it later, add the entry then.
 
 ## Placement
 
