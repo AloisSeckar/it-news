@@ -39,6 +39,7 @@ Check where can you meet fellow Java enthusiasts at:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-21`** | [Java 27 hotrods the JVM](https://www.infoworld.com/article/4260008/java-27-hotrods-the-jvm.html) - how **JDK 27**'s addition of compact object headers by default and the preview `LazyConstant` API helps to reduce memory overhead and enables faster startup and JIT constant folding |
 | **`2026-12-17`** | [Exceptions Are Prompts Now](https://javapro.io/2026/12/17/exceptions-are-prompts-now/) - article on **Spring AI** tool calling that treats exception messages as model input and proposes **Error-Channel Non-Interference**, a **jqwik** property test that keeps untrusted error text from changing agent authority |
 | **`2026-12-17`** | [Java Finally Gets a JSON API](https://www.javacodegeeks.com/2026/12/java-finally-gets-a-json-api-why-it-took-two-decades-and-what-a-small-api-means-for-jackson-and-gson-users.html) - **JEP 540** will add a small, strict, incubator **JSON API** to **JDK 28** with about ten types and no data binding |
 | **`2026-12-16`** | [Announcing ADK for Java 2.0](https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/) - **ADK for Java 2.0** adds typed, graph-based workflows with routing, fan-out and fan-in, retries and human-in-the-loop pauses for production JVM agents |
