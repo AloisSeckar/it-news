@@ -12,6 +12,7 @@ Check also my [Nuxt News](https://alois-seckar.cz/digest-nuxt), [Java News](http
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-17`** | [Vue in 2027: What to Look Forward To](https://certificates.dev/blog/vue-in-2027-what-to-look-forward-to) - **Reza Baar** delivers a look ahead at the near future of **Vue.js** ecosystem including  **Vapor Mode**, **Vue 3.6**, **Vite 8**, ESM-only library updates, and unconfirmed plans for **Vue 4** |
 | **`2026-12-07`** | [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) - Anthropic's forward deployed engineers describe a five-phase, 13-step process of creating an enterprise **AI agent** |
 | **`2026-11-17`** | [Why I Switched to Vite+](https://www.bencodezen.io/blog/why-i-switched-to-vite-plus) - an insightful personal experience of adopting **Vite+** as a primary JavaScript development toolchain unified in a single CLI |
 | **`2026-11-09`** | [Maven Practices That Pay Off](https://foojay.io/today/beyond-mvn-install-maven-practices/) - practical tips for **Maven** build settings to make your apps better |
