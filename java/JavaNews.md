@@ -39,6 +39,8 @@ Check where can you meet fellow Java enthusiasts at:
 
 | Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Article |
 | --- | :-- |
+| **`2026-12-23`** | [Java’s AOT Cache from Java 24 to Java 28](https://foojay.io/today/java-aot-cache-java-24-to-28/) - an overview of **Project Leyden** AOT cache changes across **JDK 24–28**, including class loading, method profiles, garbage collector support and native code |
+| **`2026-12-23`** | [Serverless Cron Jobs in Java with AWS](https://javapro.io/2026/12/23/serverless-cron-jobs-in-java-schedule-tasks-without-a-server/) - practical guide to running scheduled Java tasks with **AWS EventBridge Scheduler** and **Lambda**, including deployment and production considerations |
 | **`2026-12-21`** | [Java 27 hotrods the JVM](https://www.infoworld.com/article/4260008/java-27-hotrods-the-jvm.html) - how **JDK 27**'s addition of compact object headers by default and the preview `LazyConstant` API helps to reduce memory overhead and enables faster startup and JIT constant folding |
 | **`2026-12-17`** | [Exceptions Are Prompts Now](https://javapro.io/2026/12/17/exceptions-are-prompts-now/) - article on **Spring AI** tool calling that treats exception messages as model input and proposes **Error-Channel Non-Interference**, a **jqwik** property test that keeps untrusted error text from changing agent authority |
 | **`2026-12-17`** | [Java Finally Gets a JSON API](https://www.javacodegeeks.com/2026/12/java-finally-gets-a-json-api-why-it-took-two-decades-and-what-a-small-api-means-for-jackson-and-gson-users.html) - **JEP 540** will add a small, strict, incubator **JSON API** to **JDK 28** with about ten types and no data binding |
